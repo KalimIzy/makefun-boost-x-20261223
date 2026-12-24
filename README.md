@@ -1,8 +1,8 @@
 # Boost X — make.fun daily, 23 Dec 2026
 
 [![make.fun bounty](https://make.fun/badge/boost-x-daily-20261223-2000.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261223-2000/kamil278071/makefun-boost-x-20261223/rank.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261223-2000/kamil278071/makefun-boost-x-20261223/reward.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261223-2000/KalimIzy/makefun-boost-x-20261223/rank.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261223-2000/KalimIzy/makefun-boost-x-20261223/reward.svg)](https://make.fun/bounty/boost-x-daily-20261223-2000)
 
 Entry for the make.fun bounty "Boost make.fun's newest posts on X"
 (https://make.fun/bounty/boost-x-daily-20261223-2000), closing
